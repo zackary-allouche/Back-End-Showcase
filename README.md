@@ -28,8 +28,9 @@ Développeur Backend.
 - Tests unitaires et d'intégration
 - Documentation technique
 
-## Conception
+## Documentation complète
 
+[Dossier de projet complet (PDF)](./Dossier_Projet_deadlock.pdf)
 Les documents de conception sont disponibles dans le dossier `docs`.
 
 ## Confidentialité
